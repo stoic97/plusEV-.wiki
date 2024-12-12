@@ -10,3 +10,7 @@ We have trained the Feed forward neural network model starting from autoencoder 
 
 ### Result of the model - 
 Model was giving the right perdiction with 67% accuracy which suggests the feature were adding good information as FF nn does not taking acccount of time series component
+
+### Feature need to be added - 
+1. Statistical properties.
+2. 
